@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+.venv/
+venv/
+
+checkpoints/
+results/*
+!results/.gitkeep
+
+.idea/
+.vscode/

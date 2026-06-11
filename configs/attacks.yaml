@@ -1,0 +1,12 @@
+attacks:
+  none: {magnitude: 0.0}
+  fdi_position: {magnitude: 8.0}
+  fdi_velocity: {magnitude: 5.0}
+  fdi_acceleration: {magnitude: 3.0}
+  replay: {magnitude: 20}
+  delay: {magnitude: 12}
+  packet_loss: {magnitude: 1.0}
+  spoofing: {magnitude: 1.0}
+  collusion: {magnitude: 6.0}
+  stealth: {magnitude: 4.0}
+  mixed: {magnitude: 5.0}

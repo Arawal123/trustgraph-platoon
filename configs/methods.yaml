@@ -1,0 +1,9 @@
+methods:
+  - raw_cacc
+  - no_v2v_acc
+  - chi2_cacc
+  - residual_trust_cacc
+  - gnn_trust_cacc
+  - safegraph_cacc
+  - shielded_safegraph_cacc
+  - oracle_trust_cacc
